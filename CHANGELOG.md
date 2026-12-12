@@ -3,6 +3,10 @@
 The following is a list of notable changes to the Mantine ContextMenu component.  
 Minor versions that are not listed in the changelog are minor bug fixes and small internal improvements or refactorings.
 
+## 9.9.1 (2026-12-12)
+
+- Update dev dependencies to ensure compatibility with Mantine 9.9.1
+
 ## 9.9.0 (2026-12-07)
 
 - Update dev dependencies to ensure compatibility with Mantine 9.9.0
