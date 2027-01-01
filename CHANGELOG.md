@@ -3,6 +3,11 @@
 The following is a list of notable changes to the Mantine ContextMenu component.  
 Minor versions that are not listed in the changelog are minor bug fixes and small internal improvements or refactorings.
 
+## 9.9.3 (2027-01-01)
+
+- Update dev dependencies to ensure compatibility with Mantine 9.9.3
+- Update GitHub actions workflow job versions
+
 ## 9.9.1 (2026-12-12)
 
 - Update dev dependencies to ensure compatibility with Mantine 9.9.1
